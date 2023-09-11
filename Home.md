@@ -5,7 +5,7 @@
 
 ## Objetivos
 
-* Digitalización
+* Digitalización: \n
 Se busca poder pasar del sistema análogo de cuadernos a un sistema digital.
 
 * Fidelidad
