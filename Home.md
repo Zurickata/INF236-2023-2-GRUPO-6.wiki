@@ -1,4 +1,4 @@
-#Proyecto grupo 6
+# Grupo 6
 
 * [Diagrama de contexto](diagrama-de-contexto)
 
