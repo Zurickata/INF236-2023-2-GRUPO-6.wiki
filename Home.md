@@ -5,7 +5,7 @@
 
 ## Objetivos
 
-* Digitalización: se busca poder pasar del sistema análogo de cuadernos a un sistema digital.
+- Digitalización: se busca poder pasar del sistema análogo de cuadernos a un sistema digital.
 * Fidelidad: evitar errores de datos de pacientes, exámenes y médicos.
 * Orden: poder acceder a cualquier registro y ser capaz de ordenarlos y extraer información.
 
