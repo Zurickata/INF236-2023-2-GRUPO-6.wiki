@@ -1,4 +1,4 @@
-# Grupo 6
+# Avance H2
 
 * [Diagrama de contexto](diagrama-de-contexto)
 
