@@ -1,6 +1,7 @@
 # Avance H2
 
 * [Diagrama de contexto](diagrama-de-contexto)
+* [Modelo de dominio](modelo-de-dominio)
 
 ## Objetivos
 
