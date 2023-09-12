@@ -11,9 +11,9 @@
 
 ## Criterios de éxito
 
-1. Reducción del tiempo actual necesario para ingresar una hora
-2. Como Paciente ser capaz de revisar mi hora en cualquier momento
-3. 
+1. Reducción del tiempo actual necesario para ingresar una hora.
+2. Como Paciente ser capaz de revisar mi hora en cualquier momento.
+3. Cualquier cambio es sincrónicamente actualizado para ser visto por cualquier persona autorizada.
 
 ## Actores relevantes
 
