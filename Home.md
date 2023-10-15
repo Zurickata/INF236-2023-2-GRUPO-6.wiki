@@ -21,3 +21,7 @@
 * Médicos
 * Personal administrativo
 * Técnico de Imagenología
+
+## Aspectos técnicos
+
+** [Aspectos técnicas](aspectos-técnicos)
