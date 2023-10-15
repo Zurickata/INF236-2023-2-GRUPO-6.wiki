@@ -22,6 +22,6 @@
 * Personal administrativo
 * Técnico de Imagenología
 
-## Aspectos técnicos
+## Evidencia
 
 * [Aspectos técnicas](aspectos-técnicos)
