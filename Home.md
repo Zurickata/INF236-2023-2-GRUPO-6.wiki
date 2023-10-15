@@ -24,4 +24,4 @@
 
 ## Aspectos técnicos
 
-** [Aspectos técnicas](aspectos-técnicos)
+* [Aspectos técnicas](aspectos-técnicos)
