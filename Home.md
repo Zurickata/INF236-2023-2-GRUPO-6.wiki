@@ -3,6 +3,10 @@
 * [Diagrama de contexto](diagrama-de-contexto)
 * [Modelo de dominio](modelo-de-dominio)
 
+# Avance H3
+
+* [Diagramas de Secuencia](diagramas-de-secuencia)
+
 ## Objetivos
 
 1. **Digitalización** : se busca poder pasar del sistema análogo de cuadernos a un sistema digital.
