@@ -7,6 +7,10 @@
 
 * [Diagramas de Secuencia](diagramas-de-secuencia)
 
+# Avance H4
+
+[Video Presentación prototipo](https://youtu.be/YagEttAOomA)
+
 ## Objetivos
 
 1. **Digitalización** : se busca poder pasar del sistema análogo de cuadernos a un sistema digital.
