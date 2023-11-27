@@ -12,6 +12,15 @@
 * [Video Presentación prototipo](https://youtu.be/YagEttAOomA)
 * Código Prototipo
 
+# Avance H5
+
+* Versión final del prototipo, se reemplazo por completo en favor de una aplicacón creada totalmente con React.js.
+
+# Avance 6 y 7
+
+* [Video](https://youtu.be/XpVIgzalXjc)
+* Review final en la wiki
+
 ## Objetivos
 
 1. **Digitalización** : se busca poder pasar del sistema análogo de cuadernos a un sistema digital.
