@@ -1,11 +1,11 @@
 # 1. Actualización de miembros
-José Castro, ROL: 202073550-6, continua del grupo 6 del paralelo 201.
+José Castro, ROL: 202073550-6, continúa del grupo 6 del paralelo 201.
 
-Bastian Ortega, ROL: 24500-03 , continua de niuna wea po jaja.
+Bastian Ortega, ROL: 24500-03 , continúa de niuna wea po jaja.
 
-Francisco Rebolledo, ROL: 2y2son4|4y2son6|6y2son8y8|16 , continua del grupo y del paralelo 201.
+Francisco Rebolledo, ROL: 2y2son4|4y2son6|6y2son8y8|16 , continúa del grupo y del paralelo 201.
 
-Ian Rossi A., ROL: 202004612-3, continua del grupo 6 del paralelo 201.
+Ian Rossi A., ROL: 202004612-3, continúa del grupo 6 del paralelo 201.
 
 # 2. Alphas
 Se usarán los Alpha del estándar Essence, de los cuales consideramos como prioridad en este momento el
