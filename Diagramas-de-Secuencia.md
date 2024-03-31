@@ -1,1 +1,0 @@
-![Diagramas de Secuencia](https://github.com/Zurickata/INF236-2023-2-GRUPO-6/blob/main/image2.png)
